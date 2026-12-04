@@ -1,0 +1,74 @@
+{
+  "intro": {
+    "title": "ACT I: SIGNAL LOST // PROJECT LAZARUS",
+    "lines": [
+      "You wake up on cold tile with a pulsing green sky overhead and a static-filled Pulse Baton in your hand. Your memory is gone—only a faint heartbeat monitor echoes in the back of your mind.",
+      "Across five shifting sectors of this Construct, fractured Data Shards and Glowing Orbs hold the keys to the Exit Portals. Behind secret walls and locked vaults lie fragments of who you used to be.",
+      "Black-suited Agents patrol the halls with orders to contain anyone who remembers too much. Speak to the people trapped inside—listen closely to what they tell you, and what they try to hide."
+    ],
+    "prompt": "Press [ENTER] or [SPACE] to enter Sector 01..."
+  },
+  "sector_02": {
+    "title": "ACT II: ECHO CORRIDORS",
+    "lines": [
+      "Damp teal concrete hums with distant server fans. Beyond the elevator, an artificial 'OUTSIDE' courtyard loops birdsong under a painted sky.",
+      "Armed Agents now carry Glitch Pistols, and somewhere in this sector a nervous Cartographer and a cynical Codebreaker are watching the walls shift.",
+      "Every Data Shard you recover sharpens a memory you aren't sure you want back."
+    ],
+    "prompt": "Press [ENTER] or [SPACE] to jack into Sector 02..."
+  },
+  "sector_03": {
+    "title": "ACT III: SIGNAL LABYRINTH",
+    "lines": [
+      "Yellowed, endless corridors smell of ozone and old fluorescent light. Heavy Sentinel Enforcers now breach corners with Cyber Shotguns.",
+      "Encrypted Security Keypads seal the sector's vaults—yet strangely, your fingers already know the rhythm of the keys.",
+      "Find Vance, the Signal Broker, and learn who really built the locks keeping you here."
+    ],
+    "prompt": "Press [ENTER] or [SPACE] to jack into Sector 03..."
+  },
+  "sector_04": {
+    "title": "ACT IV: CRIMSON FIREWALL",
+    "lines": [
+      "Blood-red server racks pulse like an exposed nervous system. Agile Glitch Assassins dart between the pillars with Dual-Wield SMGs.",
+      "You are no longer just an intruder—the Construct is treating your awakening like a system-wide emergency.",
+      "Seek out Nyx, the Glitch Weaver, before the Core locks its gates for good."
+    ],
+    "prompt": "Press [ENTER] or [SPACE] to jack into Sector 04..."
+  },
+  "sector_05": {
+    "title": "ACT V: CORE CONSTRUCT",
+    "lines": [
+      "The 31x31 heart of the machine. Matrix Juggernauts—gold-plated exo-units armed with Plasma Railguns—guard the final pedestals.",
+      "All four voices before this told you to stop running. Only Echo-7 waits at the edge of the Core with the truth you were never supposed to hear.",
+      "Brace yourself. Everything you fought, everyone you met, and every wall you shifted leads to what waits behind the final portal."
+    ],
+    "prompt": "Press [ENTER] or [SPACE] to breach Sector 05..."
+  },
+  "caught": {
+    "title": "CONTAINMENT PROTOCOL ENGAGED",
+    "lines": [
+      "Your vision fractures into falling green hex. Before you black out, an Agent kneels beside you—not with hatred, but with clinical relief.",
+      "\"Vitals destabilizing. Neural stress too high. Resetting Subject to sector entry—you're not ready to wake up yet.\"",
+      "The walls fold back into place. Reinitializing current sector..."
+    ],
+    "prompt": "Press [ENTER] or [SPACE] to retry sector..."
+  },
+  "bonus_intro": {
+    "title": "TWIST: THE WHITE CONSTRUCT",
+    "lines": [
+      "You step through the Core Portal—and the green code dissolves into blinding, clinical white. No maze. No ceiling. Just you and a single Root Terminal.",
+      "A medical telemetry log flashes across the air: [PROJECT LAZARUS // ARCHITECT RECOVERY COMPLETE. NEURAL TRAUMA REPAIRED. STASIS POD OPENING.]",
+      "The Construct was never a machine prison. You built it yourself after the lab collapse—a subconscious incubator to keep your mind alive while your body healed. Approach the Root Terminal to face your final firewall—or dive back in."
+    ],
+    "prompt": "Press [ENTER] or [SPACE] to enter the White Construct..."
+  },
+  "victory_boss": {
+    "title": "FINALE: THE ARCHITECT AWAKENS",
+    "lines": [
+      "The last gold-plated Juggernaut and Agent dissolve into harmless white light. For the first time, the Construct goes completely silent.",
+      "The final Agent lowers his shades and smiles: \"Firewall disengaged. All memory shards reintegrated. Welcome back to the waking world, Architect.\"",
+      "Your eyes open to real sunlight beyond the stasis glass. New Game+ (INSANE) is now unlocked—jack back into your own unthrottled simulation anytime."
+    ],
+    "prompt": "Press [ENTER] or [SPACE] to continue..."
+  }
+}
